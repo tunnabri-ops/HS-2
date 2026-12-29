@@ -1,0 +1,13 @@
+{
+  "name": "hs-2",
+  "version": "1.0.0",
+  "description": "Offline writing-style linter that flags AI-sounding cliches and filler, scores text, and applies safe deterministic fixes. CLI, web studio, agent skill. Zero dependencies.",
+  "license": "MIT",
+  "bin": { "hs2": "bin/hs2.js" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["writing", "linter", "style", "humanizer", "anti-slop", "cli"]
+}
